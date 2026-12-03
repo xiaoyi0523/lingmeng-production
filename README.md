@@ -5,7 +5,7 @@ Auto-published from private dev repo. Do not edit artifacts manually.
 | Field | Value |
 | --- | --- |
 | Latest version | `2.1.4` |
-| Built at (UTC) | 2026-12-02T02:46:24Z |
+| Built at (UTC) | 2026-12-03T03:40:38Z |
 | Source commit | `49fdce33a` |
 
 ## Layout
