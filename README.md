@@ -4,9 +4,9 @@ Auto-published from private dev repo. Do not edit artifacts manually.
 
 | Field | Value |
 | --- | --- |
-| Latest version | `2.1.6` |
-| Built at (UTC) | 2026-12-18T19:42:14Z |
-| Source commit | `334bdf965` |
+| Latest version | `2.1.7` |
+| Built at (UTC) | 2026-12-29T23:01:09Z |
+| Source commit | `1b1f9760` |
 | Keep count | 3 |
 
 ## Layout
@@ -16,6 +16,6 @@ Auto-published from private dev repo. Do not edit artifacts manually.
 
 ## Available versions
 
-- `lingmeng-2.1.4.zip`
 - `lingmeng-2.1.5.zip`
 - `lingmeng-2.1.6.zip`
+- `lingmeng-2.1.7.zip`
